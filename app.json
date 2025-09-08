@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "Work Hours Calculator",
+    "slug": "work-hours-calculator",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.oreljbh.workhourscalculator",
+      "versionCode": 1
+    },
+    "extra": {
+      "eas": {
+        "projectId": "c760b269-2ed7-4e0f-ab50-918016e0f7a1"
+      }
+    }
+  }
+}
